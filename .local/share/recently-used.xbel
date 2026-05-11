@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-04-20%2011-27-56.png" added="2026-04-20T05:57:59.581512Z" modified="2026-04-20T06:04:32.217705Z" visited="2026-04-20T05:57:59.581529Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-04-20T06:04:32.217685Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-04-20%2011-33-18.png" added="2026-04-20T06:03:18.739544Z" modified="2026-04-20T06:04:48.719248Z" visited="2026-04-20T06:03:18.739562Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-04-20T06:03:18.739570Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-04-20T06:04:48.719228Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-04-20%2011-34-04.png" added="2026-04-20T06:04:04.177810Z" modified="2026-04-20T08:49:29.078793Z" visited="2026-04-20T06:04:04.177829Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-04-20T06:04:04.177838Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-04-20T08:49:29.078791Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-04-20%2012-46-54.png" added="2026-04-20T07:16:54.411539Z" modified="2026-04-20T08:49:34.378007Z" visited="2026-04-20T07:16:54.411542Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-04-20T07:16:54.411542Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-04-20T08:49:34.378004Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-04-20%2014-17-09.png" added="2026-04-20T08:47:09.534871Z" modified="2026-04-20T08:49:49.095358Z" visited="2026-04-20T08:47:09.534871Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-04-20T08:47:09.534871Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-04-20T08:49:49.095356Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-04-20%2014-18-11.png" added="2026-04-20T08:48:11.972831Z" modified="2026-04-20T08:50:08.093002Z" visited="2026-04-20T08:48:11.972831Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-04-20T08:48:11.972834Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-04-20T08:50:08.093000Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-04-20%2014-18-58.png" added="2026-04-20T08:48:58.103908Z" modified="2026-04-20T08:50:23.379686Z" visited="2026-04-20T08:48:58.103909Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-04-20T08:48:58.103909Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-04-20T08:50:23.379685Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-04-20%2014-19-14.png" added="2026-04-20T08:49:14.219458Z" modified="2026-04-20T08:49:16.158251Z" visited="2026-04-20T08:49:14.219459Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-04-20T08:49:14.219459Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-04-20T08:49:16.158249Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-04-20%2014-50-52.png" added="2026-04-20T09:20:52.298132Z" modified="2026-04-20T09:20:53.602033Z" visited="2026-04-20T09:20:52.298132Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-04-20T09:20:52.298133Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-04-20T09:20:53.602031Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-05-07%2014-35-18.png" added="2026-05-07T09:05:18.029831Z" modified="2026-05-07T09:05:18.029834Z" visited="2026-05-07T09:05:18.029831Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-05-07T09:05:18.029831Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-05-07%2014-36-00.png" added="2026-05-07T09:06:00.586389Z" modified="2026-05-07T09:06:02.202512Z" visited="2026-05-07T09:06:00.586390Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-05-07T09:06:00.586390Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-05-07T09:06:02.202511Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-05-07%2014-42-48.png" added="2026-05-07T09:12:48.536683Z" modified="2026-05-07T09:13:14.911792Z" visited="2026-05-07T09:12:48.536683Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-05-07T09:12:48.536686Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2026-05-07T09:13:14.481514Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-05-07T09:13:14.911791Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-05-07%2015-07-56.png" added="2026-05-07T09:37:56.638653Z" modified="2026-05-07T09:37:57.551030Z" visited="2026-05-07T09:37:56.638653Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-05-07T09:37:56.638653Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-05-07T09:37:57.551028Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-05-07%2015-12-49.png" added="2026-05-07T09:42:49.129568Z" modified="2026-05-07T09:42:54.559763Z" visited="2026-05-07T09:42:49.129568Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-05-07T09:42:49.129568Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-05-07T09:42:54.559760Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-05-07%2015-44-57.png" added="2026-05-07T10:14:57.847997Z" modified="2026-05-07T10:14:59.206744Z" visited="2026-05-07T10:14:57.847998Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-05-07T10:14:57.847998Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-05-07T10:14:59.206741Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-05-07%2015-57-29.png" added="2026-05-07T10:27:29.361010Z" modified="2026-05-07T10:27:31.270571Z" visited="2026-05-07T10:27:29.361010Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-05-07T10:27:29.361010Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-05-07T10:27:31.270569Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-05-07%2016-42-16.png" added="2026-05-07T11:12:16.232605Z" modified="2026-05-07T11:12:17.470381Z" visited="2026-05-07T11:12:16.232605Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-05-07T11:12:16.232605Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-05-07T11:12:17.470378Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-05-09%2014-18-30.png" added="2026-05-09T08:48:30.754082Z" modified="2026-05-09T08:48:33.954317Z" visited="2026-05-09T08:48:30.754141Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-05-09T08:48:30.754158Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-05-09T08:48:33.954299Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-05-09%2014-21-58.png" added="2026-05-09T08:51:58.506990Z" modified="2026-05-09T08:52:00.005088Z" visited="2026-05-09T08:51:58.507008Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-05-09T08:51:58.507022Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-05-09T08:52:00.005068Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/amaya/Pictures/Screenshots/Screenshot%20from%202026-05-09%2014-27-20.png" added="2026-05-09T08:57:20.974783Z" modified="2026-05-09T08:57:22.836912Z" visited="2026-05-09T08:57:20.974800Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-05-09T08:57:20.974809Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-05-09T08:57:22.836892Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
